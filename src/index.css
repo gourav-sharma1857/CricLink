@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* This is how you define your custom CricLink colors in V4 */
+@theme {
+  --color-cric-dark: #020617;
+  --color-cric-slate: #0f172a;
+  --color-cric-neon: #a3e635;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cric-dark);
+}
