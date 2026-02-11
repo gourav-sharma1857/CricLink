@@ -11,4 +11,3 @@ A high-performance, neon-themed cricket scoring application built with React and
 ### 🛠️ Tech Stack
 - React.js
 - Tailwind CSS
-- Lucide Icons
